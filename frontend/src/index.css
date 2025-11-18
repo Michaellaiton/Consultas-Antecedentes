@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+button {
+    padding: 10px 20px;
+    background: #2b65f0;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1c4ec9;
+}
+
+input[type="text"] {
+    padding: 8px;
+    width: 260px;
+}
